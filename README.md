@@ -103,6 +103,8 @@ predictefy.com.
 
 ## Analytics
 
+- [QuantEdge 2026 Tax & PnL Exporter](https://bgdnkor.github.io/local-tools/tax-2026.html) - 100% browser-side Polymarket & Hyperliquid 2026 trade/funding exporter to IRS Form 8949 & Koinly CSV (zero API keys).
+
 - [0xinsider](https://0xinsider.com/?utm_source=predictefy) - Grades Polymarket wallets S to F from settled profit and loss, showing sports and esports boards where each large trade carries its buyer's grade.
 - [Betmoar](https://www.betmoar.fun/?utm_source=predictefy) - Web trading terminal for Polymarket featuring contract search filters, live news aggregation, and market liquidity metrics.
 - [EventWaves](https://www.eventwaves.io/?utm_source=predictefy) - Edge discovery tool for Polymarket evaluating trader skill metrics, price momentum, and volume imbalances.
