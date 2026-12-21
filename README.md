@@ -140,6 +140,7 @@ predictefy.com.
 - [Adanos Market Sentiment API](https://api.adanos.org/docs/?utm_source=predictefy) - REST API delivering Polymarket sentiment metrics for stocks and ETFs, including buzz scores, directional trend signals, and comparative endpoints for trading tools.
 - [Adjacent](https://adjacent.markets/?utm_source=predictefy) - Prediction market indices plus a developer API, pairing real-time news feeds with live market probability data.
 - [ClickHouse](https://crypto.clickhouse.com/?utm_source=predictefy) - Open-source columnar OLAP database optimized for real-time analytical queries over high-volume market trades, order book snapshots, and on-chain event logs.
+- [crypto-quant-calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) - Zero-dependency JavaScript and Python library for Polymarket Kelly bet sizing and Yes/No arbitrage checks, MIT licensed.
 - [Dome](https://domeapi.io?utm_source=predictefy) - Developer platform offering unified REST APIs and SDKs for querying real-time order books and historical trade data across multiple prediction markets.
 - [Hydromancer](https://hydromancer.xyz/hip-4?utm_source=predictefy) - REST and WebSocket API for Hyperliquid HIP-4 outcome markets, covering market metadata, settled outcomes and live market events.
 - [Marketlens](https://marketlens.trade/?utm_source=predictefy) - Quantitative research platform providing tick-level historical Polymarket order book and trade data through a Python SDK and backtesting REST API.
