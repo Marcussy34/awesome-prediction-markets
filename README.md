@@ -65,6 +65,7 @@ predictefy.com.
 - [Polymarket Tips](https://polymarket.tips?utm_source=predictefy) - Social sentiment analysis platform delivering real-time social media intelligence and trade recommendations for Polymarket contracts.
 - [PolyOdds AI](https://www.polyoddsai.com/?utm_source=predictefy) - AI research estimates on Polymarket markets with publicly graded accuracy records, a paper-trading log, and free daily research runs.
 - [PolyPulse](https://www.polypulse.tech/?utm_source=predictefy) - Chrome extension delivering real-time news analysis for Polymarket traders using automated contract detection and local data processing.
+- [polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp) - Read-only MCP server and CLI for Polymarket CLOB V2 market search, order books, fee and edge calculation, and V1 to V2 migration linting.
 - [Polyseer](https://www.polyseer.xyz/?utm_source=predictefy) - Open-source research platform generating Bayesian probability estimates and evidence-backed reports for Polymarket and Kalshi contracts.
 - [Predictefy MCP](https://www.npmjs.com/package/@predictefy/mcp?utm_source=predictefy) - MCP server exposing normalized market data, cross-venue matching, history, and execution to agents across Polymarket, Kalshi, Hyperliquid, and other venues.
 - [Predly](https://predly.ai/?utm_source=predictefy) - Prediction market analytics platform scanning Polymarket and Kalshi to identify contract mispricings against model-estimated probabilities.
