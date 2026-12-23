@@ -127,6 +127,7 @@ predictefy.com.
 - [PolyWallet](https://polywallet.info/?utm_source=predictefy) - Watchlist monitoring tool supporting tracking of up to twenty Polymarket addresses with Telegram alerts and profit leaderboards.
 - [PredictFolio](https://predictfolio.com?utm_source=predictefy) - Portfolio tracker for Polymarket enabling users to monitor historical profit and loss, win rates, and comparative trader performance.
 - [Predicting Top](https://predicting.top/?utm_source=predictefy) - Leaderboard platform displaying daily profit and loss, win rates, and on-chain wallet addresses for top Polymarket traders.
+- [Prediction Terminal](https://predictionterminal.xyz) - Check expertise with Smart Scores, spot signals with Smart Tags, follow smart money, compare odds, track traders, set alerts and analyze positions on Polymarket, Kalshi, Hyperliquid and others.
 - [Predicts.guru](https://www.predicts.guru/?utm_source=predictefy) - Wallet analysis platform visualizing Polymarket trade histories, risk-return profiles, win probability distributions, and cumulative profit timelines.
 - [Prediedge](https://prediedge.com?utm_source=predictefy) - Whale tracking platform detecting large orders, unusual wallet activity, and volume anomalies across Polymarket and Kalshi.
 - [PrognosX](https://prognosx.com/en?utm_source=predictefy) - Sports data terminal for Polymarket showing large pre-match bets and match cards, with a free tier on a 30-minute delay and a paid Pro plan.
