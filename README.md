@@ -97,6 +97,7 @@ predictefy.com.
 - [PolyCopy](https://polycopy.app?utm_source=predictefy) - Telegram bot tracking Polymarket trader wallets, open positions, and historical performance metrics without requiring private key or wallet connections.
 - [PolyIntel](https://t.me/PolyIntel_bot?utm_source=predictefy) - Telegram bot monitoring Polymarket order flow every 10 minutes to detect whale transactions, suspicious trades, and probability shifts.
 - [PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev/?utm_source=predictefy) - Polygon monitor for Polymarket UMA oracle proposals, disputes, settlements, and $5k+ whale fills, with a free delayed RSS feed and MIT n8n templates.
+- [Poly Radar Alerts](https://t.me/ZenoPolyRadarBot) - Telegram bot that sends Polymarket move notifications and offers an x402 API for programmatic access.
 - [PolySpy](https://t.me/PolySpy_bot?utm_source=predictefy) - Telegram bot delivering instant notifications for newly created Polymarket contracts with granular filtering by topic, category, and custom tag exclusions.
 - [ProbPing](https://probping.com/?utm_source=predictefy) - Real-time Polymarket and Kalshi breaking-move alerts (Telegram, Discord, email), live $5k+ whale tape, deterministic quadratic fee calculator, and verbatim resolution rule diffs.
 - [SpectralEdge](https://spectralbot.cotes.ai/?utm_source=predictefy) - Model-driven signal service calling YES or NO on Kalshi BTC 15-minute markets when confidence and edge clear a threshold, with a REST and SSE API.
