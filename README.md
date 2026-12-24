@@ -120,6 +120,7 @@ predictefy.com.
 - [Polymarket Analytics](https://polymarketanalytics.com/?utm_source=predictefy) - Web dashboard tracking Polymarket trader leaderboards, open positions, market activity, and aggregate trade volume.
 - [Polymarket Elon Tracker](https://t.me/polymarketbetbot?utm_source=predictefy) - Telegram bot tracking Elon Musk tweet frequencies, live orderbook depth, and outcome probabilities for tweet-count betting markets on Polymarket.
 - [PolymarketDash](https://www.polymarketdash.com/?utm_source=predictefy) - Trader analytics platform for Polymarket focusing on smart money flow tracking, wallet profiling, and historical market metrics.
+- [PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner?utm_source=predictefy) - MIT-licensed Python CLI that filters and ranks Polymarket liquidity reward pools by daily reward, minimum size, and capital required, with a web calculator for estimating payouts.
 - [Polyrank](https://polyrank.app/?utm_source=predictefy) - Scores Polymarket wallets on calibration, edge over the price paid and risk-adjusted return instead of profit, with a free wallet lookup and simulated strategy backtests.
 - [PolyScope](https://discord.com/invite/polyscope?utm_source=predictefy) - Discord monitoring bot delivering real-time alerts for trending Polymarket contracts, odds shifts, and top trader activity.
 - [PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check?utm_source=predictefy) - Read-only, zero-dependency Python CLI that audits Polymarket LP reward pools against live CLOB books for the `<$1/day` UTC cliff, `rewardsMinSize` hikes, and 72h volatility, MIT licensed.
@@ -134,7 +135,6 @@ predictefy.com.
 - [Synthesis](https://synthesis.trade/?utm_source=predictefy) - Multi-venue dashboard displaying live orderbooks, bid-ask depth, and cross-market price comparisons across Polymarket, Kalshi, and Limitless.
 - [Wethr](https://wethr.net/?utm_source=predictefy) - Meteorological data platform providing live forecast models and temperature tracking for weather markets on Polymarket and Kalshi.
 - [Wincy Polymarket Bot](https://t.me/wincy_polymarket_bot?utm_source=predictefy) - Telegram bot detailing the five largest position holders in any Polymarket contract, showing position sizes, directions, and wallet links.
-- [PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner) - Open-source Python CLI and web calculator that scores Polymarket CLOB liquidity reward pools using live Level-2 orderbook depth, spread caps, and minimum share requirements.
 
 ## APIs
 
