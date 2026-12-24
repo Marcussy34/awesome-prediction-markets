@@ -245,6 +245,7 @@ predictefy.com.
 - [Polycool](https://polycoolapp.com/?utm_source=predictefy) - Non-custodial Polymarket trading and copy-trading app for iOS, Android, and Telegram, with automated wallet following and real-time smart-money alerts.
 - [Polylerts](https://t.me/Polylerts_bot?utm_source=predictefy) - Free Telegram bot tracking up to 15 Polymarket wallets at once, sending trade alerts and analytical reports to study top traders.
 - [PolyTracker](https://t.me/polytracker0_bot?utm_source=predictefy) - Telegram bot that watches chosen Polymarket wallets and sends notifications on new transactions with market details and direct links.
+- [TrueHold](https://www.truehold.xyz/track/polymarket?utm_source=predictefy) - Tracks a Polymarket wallet by address, valuing open positions and realised P&L alongside the owner's other crypto wallets and exchange accounts.
 
 ## Trading Bots
 
