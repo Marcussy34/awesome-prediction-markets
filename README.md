@@ -215,6 +215,7 @@ predictefy.com.
 ## Extensions
 
 - [PMs4X](https://chromewebstore.google.com/detail/prediction-markets-for-x/cpimmfoflnoomfabkemagplkjeaemndp?utm_source=predictefy) - Chrome browser extension that surfaces matching Polymarket markets directly inside Twitter/X timelines, with no signup, wallet connection, or data collection required.
+- [PolyEdge Lite](https://github.com/kentsmallt/polyedge-lite) - Open-source MIT Manifest V3 Chrome extension that overlays Polymarket implied probability sums, vig, bid-ask spreads, and Kelly break-even sizing.
 
 ## Funds
 
