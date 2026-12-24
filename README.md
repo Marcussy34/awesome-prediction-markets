@@ -65,7 +65,7 @@ predictefy.com.
 - [Polymarket Tips](https://polymarket.tips?utm_source=predictefy) - Social sentiment analysis platform delivering real-time social media intelligence and trade recommendations for Polymarket contracts.
 - [PolyOdds AI](https://www.polyoddsai.com/?utm_source=predictefy) - AI research estimates on Polymarket markets with publicly graded accuracy records, a paper-trading log, and free daily research runs.
 - [PolyPulse](https://www.polypulse.tech/?utm_source=predictefy) - Chrome extension delivering real-time news analysis for Polymarket traders using automated contract detection and local data processing.
-- [polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp) - Read-only MCP server and CLI for Polymarket CLOB V2 market search, order books, fee and edge calculation, and V1 to V2 migration linting.
+- [polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp?utm_source=predictefy) - Read-only MCP server and CLI for Polymarket CLOB V2 market search, order books, fee and edge calculation, and V1 to V2 migration linting.
 - [Polyseer](https://www.polyseer.xyz/?utm_source=predictefy) - Open-source research platform generating Bayesian probability estimates and evidence-backed reports for Polymarket and Kalshi contracts.
 - [Predictefy MCP](https://www.npmjs.com/package/@predictefy/mcp?utm_source=predictefy) - MCP server exposing normalized market data, cross-venue matching, history, and execution to agents across Polymarket, Kalshi, Hyperliquid, and other venues.
 - [Predly](https://predly.ai/?utm_source=predictefy) - Prediction market analytics platform scanning Polymarket and Kalshi to identify contract mispricings against model-estimated probabilities.
@@ -96,7 +96,7 @@ predictefy.com.
 - [PolyAlertHub](https://polyalerthub.com/?utm_source=predictefy) - Notification service dispatching email and Telegram alerts for Polymarket whale transactions, top trader positions, and emerging market trends.
 - [PolyCopy](https://polycopy.app?utm_source=predictefy) - Telegram bot tracking Polymarket trader wallets, open positions, and historical performance metrics without requiring private key or wallet connections.
 - [PolyIntel](https://t.me/PolyIntel_bot?utm_source=predictefy) - Telegram bot monitoring Polymarket order flow every 10 minutes to detect whale transactions, suspicious trades, and probability shifts.
-- [PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev) - Polygon monitor for Polymarket UMA oracle proposals, disputes, settlements, and $5k+ whale fills, with a free delayed RSS feed and MIT n8n templates.
+- [PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev/?utm_source=predictefy) - Polygon monitor for Polymarket UMA oracle proposals, disputes, settlements, and $5k+ whale fills, with a free delayed RSS feed and MIT n8n templates.
 - [PolySpy](https://t.me/PolySpy_bot?utm_source=predictefy) - Telegram bot delivering instant notifications for newly created Polymarket contracts with granular filtering by topic, category, and custom tag exclusions.
 - [ProbPing](https://probping.com/?utm_source=predictefy) - Real-time Polymarket and Kalshi breaking-move alerts (Telegram, Discord, email), live $5k+ whale tape, deterministic quadratic fee calculator, and verbatim resolution rule diffs.
 - [SpectralEdge](https://spectralbot.cotes.ai/?utm_source=predictefy) - Model-driven signal service calling YES or NO on Kalshi BTC 15-minute markets when confidence and edge clear a threshold, with a REST and SSE API.
@@ -118,23 +118,24 @@ predictefy.com.
 - [OVERROUND](https://www.overround.pro/?utm_source=predictefy) - Skill leaderboard scoring Polymarket wallets on the prices they paid rather than profit, with subscriber alerts on position changes and a public ledger grading how they resolved.
 - [PM Wisdom](https://pmwisdom.com/?utm_source=predictefy) - Community directory and comparison resource indexing hundreds of prediction market exchanges, data tools, and ecosystem projects.
 - [PMWallets](https://pmwallets.com/?utm_source=predictefy) - Polymarket trader leaderboard computed from Polygon chain data, scoring linked wallets as one trader with win-rate confidence intervals, plus a paid WebSocket and webhook fill feed.
-- [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - Tax CSV normalizer for Polymarket Data API v2 events, $0 expirations, and un-netted Hyperliquid funding rollups, with an MIT offline CLI.
+- [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev/?utm_source=predictefy) - Tax CSV normalizer for Polymarket events, $0 expirations, and Hyperliquid funding, with a free preview, a paid one-time unlock, and an MIT offline CLI.
 - [PolyInsider](https://polyinsider.io?utm_source=predictefy) - Real-time dashboard flagging first-time Polymarket wallets placing bets of at least 5,000 dollars, paired with whale trader rankings.
 - [Polymarket Analytics](https://polymarketanalytics.com/?utm_source=predictefy) - Web dashboard tracking Polymarket trader leaderboards, open positions, market activity, and aggregate trade volume.
 - [Polymarket Elon Tracker](https://t.me/polymarketbetbot?utm_source=predictefy) - Telegram bot tracking Elon Musk tweet frequencies, live orderbook depth, and outcome probabilities for tweet-count betting markets on Polymarket.
 - [PolymarketDash](https://www.polymarketdash.com/?utm_source=predictefy) - Trader analytics platform for Polymarket focusing on smart money flow tracking, wallet profiling, and historical market metrics.
 - [Polyrank](https://polyrank.app/?utm_source=predictefy) - Scores Polymarket wallets on calibration, edge over the price paid and risk-adjusted return instead of profit, with a free wallet lookup and simulated strategy backtests.
 - [PolyScope](https://discord.com/invite/polyscope?utm_source=predictefy) - Discord monitoring bot delivering real-time alerts for trending Polymarket contracts, odds shifts, and top trader activity.
-- [Polyrama](https://polyrama.io) - Open-source real-time analytics terminal, REST API, and MCP server for Polymarket and Kalshi with live 40+ prediction-market volume comparisons, whale/signal feeds, trader leaderboards, and free probability/arbitrage/Kelly calculators.
+- [Polyrama](https://polyrama.io/?utm_source=predictefy) - Real-time analytics terminal and REST API for Polymarket and Kalshi with cross-venue volume comparisons, whale signals, trader leaderboards, calculators, and an MIT-licensed MCP server.
 - [PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check?utm_source=predictefy) - Read-only, zero-dependency Python CLI that audits Polymarket LP reward pools against live CLOB books for the `<$1/day` UTC cliff, `rewardsMinSize` hikes, and 72h volatility, MIT licensed.
 - [Polysights](https://app.polysights.xyz/?utm_source=predictefy) - Market analytics dashboard combining custom Polymarket metrics, automated news summaries, and price change alerts.
 - [PolyWallet](https://polywallet.info/?utm_source=predictefy) - Watchlist monitoring tool supporting tracking of up to twenty Polymarket addresses with Telegram alerts and profit leaderboards.
 - [PredictFolio](https://predictfolio.com?utm_source=predictefy) - Portfolio tracker for Polymarket enabling users to monitor historical profit and loss, win rates, and comparative trader performance.
 - [Predicting Top](https://predicting.top/?utm_source=predictefy) - Leaderboard platform displaying daily profit and loss, win rates, and on-chain wallet addresses for top Polymarket traders.
-- [Prediction Terminal](https://predictionterminal.xyz) - Check expertise with Smart Scores, spot signals with Smart Tags, follow smart money, compare odds, track traders, set alerts and analyze positions on Polymarket, Kalshi, Hyperliquid and others.
+- [Prediction Terminal](https://predictionterminal.xyz/?utm_source=predictefy) - Analytics terminal for Polymarket, Kalshi, and Hyperliquid with trader scores, style tags, an odds screener, order books, alerts, and wallet tracking.
+- [PredictScope](https://predictscope.app/?utm_source=predictefy) - Pairs AI research on Polymarket and Kalshi resolution rules with a dashboard for inspecting large Polymarket trades and wallet positions.
 - [Predicts.guru](https://www.predicts.guru/?utm_source=predictefy) - Wallet analysis platform visualizing Polymarket trade histories, risk-return profiles, win probability distributions, and cumulative profit timelines.
 - [Prediedge](https://prediedge.com?utm_source=predictefy) - Whale tracking platform detecting large orders, unusual wallet activity, and volume anomalies across Polymarket and Kalshi.
-- [Press Tab](https://presstab.gg) - Polymarket and Kalshi prices for esports matches (CS2, League of Legends, Valorant, Dota 2) with live scores, streams, price history and large-trade tracking.
+- [Press Tab](https://presstab.gg/?utm_source=predictefy) - Polymarket and Kalshi prices for esports matches (CS2, League of Legends, Valorant, Dota 2) with live scores, streams, price history and large-trade tracking.
 - [PrognosX](https://prognosx.com/en?utm_source=predictefy) - Sports data terminal for Polymarket showing large pre-match bets and match cards, with a free tier on a 30-minute delay and a paid Pro plan.
 - [sg.tips](https://sg.tips/?utm_source=predictefy) - Live feed of orders from Polymarket and Kalshi traders screened for profit on settled trades, with trader records and match probability charts for sports and esports.
 - [Synthesis](https://synthesis.trade/?utm_source=predictefy) - Multi-venue dashboard displaying live orderbooks, bid-ask depth, and cross-market price comparisons across Polymarket, Kalshi, and Limitless.
@@ -174,7 +175,6 @@ predictefy.com.
 - [fergmolina](https://dune.com/fergmolina/polymarket-markets-data?utm_source=predictefy) - Dune Analytics dashboard visualizing Polymarket on-chain transaction data, open event contracts, and active user metrics via Gamma API integration.
 - [KuCoinVentures](https://dune.com/kucoinventures/trading-bots-on-polymarket?utm_source=predictefy) - Dune Analytics dashboard tracking automated trading bot activity, transaction volume share, and address behavior across Polymarket order books.
 - [LayerHub](https://layerhub.xyz/protocols/polymarket?utm_source=predictefy) - On-chain analytics dashboard tracking Polymarket wallet interaction history, volume distributions, user retention metrics, and individual trader performance.
-- [Pizzint Watch](https://www.pizzint.watch/?utm_source=predictefy) - Dashboard correlating late-night pizza shop foot traffic near the Pentagon with Polymarket geopolitical contract pricing for OSINT signals.
 - [Pulse Arena](https://zerobox.fastmesh.dev/app/pulse-arena-pool?utm_source=predictefy) - Browser dashboard combining live Polymarket event odds monitoring, quarter-Kelly edge sizing, and a multi-leg parlay calculator.
 - [Token Terminal](https://tokenterminal.com?utm_source=predictefy) - Financial analytics platform standardizing on-chain metrics, protocol revenue, active users, and fee data for blockchains and decentralized applications.
 - [Zapper](https://zapper.xyz/apps/polymarket?utm_source=predictefy) - Web3 portfolio dashboard featuring integrated Polymarket position tracking, multi-chain balance monitoring, and on-chain transaction history across EVM networks.
@@ -184,7 +184,7 @@ predictefy.com.
 - [alexmccullough](https://dune.com/alexmccullough/how-accurate-is-polymarket?utm_source=predictefy#a-few-things-immediately-stand-out) - Dune Analytics dashboard analyzing Polymarket historical contract calibration, outcome distributions, probability biases, and accuracy across price buckets.
 - [Artemis](https://www.artemis.ai/sectors?tab=prediction_markets&utm_source=predictefy) - Market data platform tracking real-time trading volume, open interest, daily active users, and transaction flows across Polymarket and Kalshi.
 - [Blockworks](https://blockworks.com/analytics/polymarket?utm_source=predictefy) - Research analytics suite tracking Polymarket on-chain activity, daily volume breakdowns, liquidity distribution, and active wallet segments.
-- [DepthFeed](https://depthfeed.com) - Recorded and live order-book depth for Polymarket and Kalshi through REST, WebSocket and MCP, with a free tier limited to seven days of history.
+- [DepthFeed](https://depthfeed.com/?utm_source=predictefy) - Recorded and live order-book depth for Polymarket and Kalshi through REST, WebSocket and MCP, with a free tier limited to seven days of history.
 - [filarm](https://dune.com/filarm/polymarket-activity?utm_source=predictefy) - Dune Analytics dashboard tracking Polymarket daily active traders, cumulative volume trends, token liquidity, and monthly user growth metrics.
 - [Goldsky](https://goldsky.com/?utm_source=predictefy) - Data indexing infrastructure providing real-time subgraphs, custom data pipelines, and webhook streaming for Polymarket on-chain events.
 - [Libertatem UMA Disputes](https://github.com/criestefani/libertatem-security/tree/main/notes/2026-12-polymarket-disputes-moved-oracles?utm_source=predictefy) - CC BY 4.0 dataset of dispute events on UMA's Polygon oracles, with Polymarket questions paired to their final answers, plus an MIT collector for any block range.
@@ -202,7 +202,6 @@ predictefy.com.
 - [HyperOdd](https://hyperodd.com?utm_source=predictefy) - Leveraged trading platform for prediction markets, offering up to 20x leverage across politics, sports, crypto, and stock outcomes.
 - [Ostium](https://app.ostium.com/strategies?utm_source=predictefy) - Automating trading strategy execution on top of Polymarket market data for hands-free, rule-based position management.
 - [Robin](https://robin.markets?utm_source=predictefy) - Yield-focused platform that deploys capital into delta-neutral strategies to earn DeFi yield on top of Polymarket positions automatically.
-- [SuiBets](https://suibets.com/?utm_source=predictefy) - Decentralized sports betting protocol on the Sui network, settling wagers on-chain with a multisig treasury and formally verified smart contracts.
 
 ## Education
 
