@@ -151,6 +151,7 @@ predictefy.com.
 - [Dome](https://domeapi.io?utm_source=predictefy) - Developer platform offering unified REST APIs and SDKs for querying real-time order books and historical trade data across multiple prediction markets.
 - [Hydromancer](https://hydromancer.xyz/hip-4?utm_source=predictefy) - REST and WebSocket API for Hyperliquid HIP-4 outcome markets, covering market metadata, settled outcomes and live market events.
 - [Marketlens](https://marketlens.trade/?utm_source=predictefy) - Quantitative research platform providing tick-level historical Polymarket order book and trade data through a Python SDK and backtesting REST API.
+- [MatchWire](https://matchwire.win/) - Paid REST and MCP mapping service matching sports games across Kalshi, Polymarket, Predict.fun and SX Bet by venue market ID, without prices; key required, 14-day Starter trial.
 - [pmfees](https://github.com/swaphunt/pmfees?utm_source=predictefy) - Python library and CLI that computes exact trading fees and break-even prices for Kalshi, Polymarket US and polymarket.com, MIT licensed.
 - [PMXT](https://github.com/qoery-com/pmxt?utm_source=predictefy) - Open-source unified API client for querying prediction market data and trading across multiple exchanges through a CCXT-inspired standardized interface.
 - [PolyRouter](https://polyrouter.io?utm_source=predictefy) - Unified API service delivering normalized market data from Kalshi, Polymarket, and Limitless through a single API key and standardized interface.
