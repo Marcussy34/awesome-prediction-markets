@@ -288,4 +288,5 @@ predictefy.com.
 - [PolyFakeIt](https://www.polyfakeit.com/?utm_source=predictefy) - Mockup generator producing fake prediction market screenshots with customizable odds, charts, and betting interfaces for entertainment and content creation.
 - [Polyteller](https://polyteller.com/?utm_source=predictefy) - Free Chrome extension adding live market countdowns, trade notifications, a privacy mode, and safety checks for Polymarket traders.
 - [Prediction Index](https://predictionindex.xyz/?utm_source=predictefy) - Ranking dashboard and directory listing over 140 prediction market projects, filterable by chain, market type, and operating status.
+- [Probline Kalshi Calculator](https://probline.dev/tools/kalshi-calculator) - Free browser tool converting a Kalshi price to American odds and showing fees, payout, profit, and break-even for taker or maker orders, with no account.
 - [UMA rocks](https://www.uma.rocks/?utm_source=predictefy) - Self-custodial platform automating UMA token delegation for oracle voting rewards tied to Polymarket dispute resolution.
