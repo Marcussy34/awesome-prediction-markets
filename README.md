@@ -75,6 +75,7 @@ predictefy.com.
 - [TurbineFi](https://turbinefi.com?utm_source=predictefy) - Algorithmic trading platform for Kalshi and Polymarket to backtest, build, and deploy automated market-making and arbitrage bots.
 - [UnifAI](https://unifai.network?utm_source=predictefy) - DeFi infrastructure platform enabling autonomous agents to discover, automate, and optimize liquidity and yield strategies across protocols.
 - [Windmill](https://windmill.markets/?utm_source=predictefy) - Hosted service that turns plain-English Kalshi strategies into AI agents, with free paper trading against the live order book and live trading through your own API key.
+- [PolyGap by 999 Solutions](https://polygap.999solutions.fr/) - Desktop app comparing Polymarket odds with probability estimates from two AI analysts, the second without seeing the odds.
 
 ## Aggregators
 
