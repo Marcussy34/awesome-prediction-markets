@@ -161,6 +161,8 @@ predictefy.com.
 
 ## Arbitrage
 
+- [ArbEdge](https://getarbedge.com) - Cross-venue prediction-market scanner, exact parabolic fee calculator, SHA-256 settlement-rule guard, and open-source MCP server (`arbedge-mcp`) across Kalshi, Polymarket US, Novig, Crypto.com CDNA, and Global Polymarket.
+
 - [ArbBets](https://getarbitragebets.com/?utm_source=predictefy) - Scanning platform calculating cross-venue arbitrage and positive expected value opportunities across Polymarket, Kalshi, and traditional sportsbooks.
 - [Dissonance.fi](https://dissonance.fi/?utm_source=predictefy) - Cross-venue signal feed matching the same event across Kalshi, Polymarket, Limitless and other venues, with fee- and depth-checked gaps and free real-time Telegram alerts.
 - [Eventarb](https://www.eventarb.com/?utm_source=predictefy) - Free web tool calculating price discrepancies and alerting cross-platform arbitrage opportunities across Polymarket, Kalshi, and Robinhood.
