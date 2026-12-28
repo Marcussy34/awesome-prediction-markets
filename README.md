@@ -210,6 +210,7 @@ predictefy.com.
 - [PolyNoob](https://polynoob.com/?utm_source=predictefy) - Beginner-focused encyclopedia and guide covering Polymarket trading strategies, trader insights, and other educational material for new users.
 - [Prediction Market Use Cases](https://prediction-market-use-cases.vercel.app/?utm_source=predictefy) - Free directory of public Kalshi and Polymarket bots, AI agents and tools, each linked to its source with dates, plus build guides and a glossary.
 - [PredictionMarket.tools](https://www.predictionmarket.tools/?utm_source=predictefy) - Free Polymarket and Kalshi tool directory with platform comparisons, calculators, API guides, and a runnable paper trading bot tutorial.
+- [Sloppy Stakes](https://sloppystakes.co/learn) - Free guides explain how to read bids and asks, account for fees, and compare settlement rules on Kalshi and Polymarket.
 - [The Oracle by Polymarket](https://news.polymarket.com/?utm_source=predictefy) - Newsletter and podcast produced by Polymarket, covering news, market commentary, and analysis tied to live prediction market activity.
 
 ## Extensions
