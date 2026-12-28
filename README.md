@@ -169,6 +169,7 @@ predictefy.com.
 - [Polytrage](http://t.me/polytrage?utm_source=predictefy) - Telegram channel posting Polymarket arbitrage signals every 15 minutes with bid-ask spreads and direct trade links.
 - [Predictefy Arbitrage](https://predictefy.com/en/arbitrage?utm_source=predictefy) - Cross-venue price discrepancies between matched markets, labeled indicative or executable depending on whether live book and execution gates pass.
 - [Prediction Hunt](https://predictionhunt.com/?utm_source=predictefy) - Cross-exchange comparison platform updating every five minutes to detect arbitrage opportunities and match equivalent contracts across Kalshi, Polymarket, and PredictIt.
+- [R7Lab ARB-Radar](https://r7ai.xyz/arb?utm_source=predictefy) - Read-only scanner comparing live binary probabilities, bid-ask spreads, and cross-venue divergences across Kalshi, Polymarket, and Manifold, also exposed via a free MCP server.
 
 ## Dashboards
 
