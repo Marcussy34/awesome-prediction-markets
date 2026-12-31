@@ -107,6 +107,7 @@ predictefy.com.
 
 - [0xinsider](https://0xinsider.com/?utm_source=predictefy) - Grades Polymarket wallets S to F from settled profit and loss, showing sports and esports boards where each large trade carries its buyer's grade.
 - [Betmoar](https://www.betmoar.fun/?utm_source=predictefy) - Web trading terminal for Polymarket featuring contract search filters, live news aggregation, and market liquidity metrics.
+- [EVDESK](https://evdesk.ai/?utm_source=predictefy) - Paid trading terminal for Kalshi showing the full order book, the largest orders, the fee before each trade and one press order placement.
 - [EventWaves](https://www.eventwaves.io/?utm_source=predictefy) - Edge discovery tool for Polymarket evaluating trader skill metrics, price momentum, and volume imbalances.
 - [FirePolymarket](https://firepolymarket.com?utm_source=predictefy) - Market scanner classifying Polymarket traders into smart money and whale tiers while scoring contract momentum using Fire Scores.
 - [Glypse](https://glypse.ai/?utm_source=predictefy) - Free research and analytics for prediction markets, combining a market screener, event briefings, social sentiment analysis, and a custom-pair arbitrage scanner.
