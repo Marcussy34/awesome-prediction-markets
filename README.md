@@ -140,6 +140,7 @@ predictefy.com.
 - [PrognosX](https://prognosx.com/en?utm_source=predictefy) - Sports data terminal for Polymarket showing large pre-match bets and match cards, with a free tier on a 30-minute delay and a paid Pro plan.
 - [sg.tips](https://sg.tips/?utm_source=predictefy) - Live feed of orders from Polymarket and Kalshi traders screened for profit on settled trades, with trader records and match probability charts for sports and esports.
 - [Synthesis](https://synthesis.trade/?utm_source=predictefy) - Multi-venue dashboard displaying live orderbooks, bid-ask depth, and cross-market price comparisons across Polymarket, Kalshi, and Limitless.
+- [TerryCalls](https://terrycalls.com/bitcoin-up-or-down?utm_source=github&utm_campaign=directory) - Shows Polymarket US and Kalshi data for short Bitcoin Up or Down windows, with Terry's Bitcoin calls, a free API and an MCP server.
 - [Wethr](https://wethr.net/?utm_source=predictefy) - Meteorological data platform providing live forecast models and temperature tracking for weather markets on Polymarket and Kalshi.
 - [Wincy Polymarket Bot](https://t.me/wincy_polymarket_bot?utm_source=predictefy) - Telegram bot detailing the five largest position holders in any Polymarket contract, showing position sizes, directions, and wallet links.
 
