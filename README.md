@@ -277,6 +277,7 @@ predictefy.com.
 - [Rainmaker](https://rainmaker.fun/?utm_source=predictefy) - AI agent terminal unifying arbitrage scanning, copy trading, and analytics across Polymarket and Kalshi, branded as the Cloud9 Agentic Terminal.
 - [Sharpe Terminal](https://beta.sharpeterminal.com/?utm_source=predictefy) - Trading terminal for prediction markets offering order management, market monitoring, and Polymarket social feeds with trader analytics, currently in public beta.
 - [Whalidate](https://whalidate.com/?utm_source=predictefy) - Copy-trading web app for Polymarket that scores wallets on settled trades and worst drawdown, then copies new trades that pass the user's rules, with free paper trading.
+- [Zifra](https://zifra.ai/) - Self-custodial iPhone wallet that trades Polymarket prediction markets alongside swaps and Hyperliquid perps, in open TestFlight beta.
 
 ## Other
 
